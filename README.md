@@ -1,78 +1,84 @@
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Thisari Hettiarachchi</h1>
-<h3 align="center">💻 Passionate IT student exploring Full-Stack Development and UI/UX design. </h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=thisari-hettiarachchi&label=Profile%20views&color=0e75b6&style=flat" alt="thisari-hettiarachchi" /> </p>
+\<h1 align="center">Hi 👋, I'm Thisari Hettiarachchi\</h1>
 
-<p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="" height="300" width="300" /></p>
-<table align="left">
-<tr border="none">
-<td width="50%" align="left">
+\<h3 align="center">Full-Stack Developer | Software Engineering Undergraduate | UI/UX Enthusiast\</h3>
 
-- 🧑‍🎓 I’m an Undergraduate at **CINEC**
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=thisari-hettiarachchi&label=Profile%20Views&color=4b41e1&style=flat](https://komarev.com/ghpvc/?username=thisari-hettiarachchi\&label=Profile%20Views\&color=4b41e1\&style=flat)" alt="Profile Views" /> \</p>
 
-- 📫 How to reach me **msthisari@gmail.com**
-- 🔗 Explore My Portfolio Website  
-      [**Click here to visit**](https://thisari-hettiarachchi.vercel.app/ )
-  
+---
 
-</td>
+\<img align="right" alt="Coding Animation" width="330" src="[https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif](https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif)" />
 
-</tr>
-</table>
+### 👩‍💻 About Me
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- 🎓 Final-Year BSc (Hons) Software Engineering Undergraduate at **CINEC Campus**
 
+- 💼 Currently working as a **Full-Stack Developer at WestField Campus**
 
-<h3 align="center"><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"> My Statistics:</h3>
-<p align="center">
-<table align="center">
-<tr border="none">
-<td width="50%" align="center">
-  
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=thisari-hettiarachchi&theme=dark&show_icons=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" alt="">
+- 💻 Passionate about building modern, responsive, and user-friendly web applications.
 
-  <br></br>
-  <img  title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Mark streak" src="https://github-readme-streak-stats.herokuapp.com/?user=thisari-hettiarachchi&theme=dark&show_icons=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40" /> 
-  
-  <br></br>
-</td>
-<td width="50%" align="center">
+- 🎨 Interested in UI/UX Design and creating meaningful digital experiences.
 
-  <img  align="center"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=thisari-hettiarachchi&theme=dark&show_icons=true&count_private=true&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"/>
-  
-  </td>
-</tr>
-</table>
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- 🌱 Continuously learning and improving my software engineering skills.
 
+- 🚀 Enjoy turning ideas into practical digital solutions.
 
-<h3 align="center"><img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="80px"> Connect with me:</h3>
-<p align="center">
-  <a href="mailto:msthisari@gmail.com"> <img src="https://skillicons.dev/icons?i=gmail"/></a> ‎
-   <a href="[mailto:msthisari@gmail.com](https://linkedin.com/in/www.linkedin.com/in/thisari-hettiarachchi-40a431228)"> <img src="https://skillicons.dev/icons?i=linkedin"/> </a> ‎
-</p>
-  ‎ ‎
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+- 📫 Reach me at: [**msthisari@gmail.com**](mailto\:msthisari@gmail.com)
 
+- 🌐 Portfolio: [thisari-hettiarachchi.vercel.app](https://thisari-hettiarachchi.vercel.app/)
 
-<h3 align="center">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25">
-  Languages and Tools:
-</h3>
+- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/thisarihettiarachchi-40a431228/)
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,html,java,js,cpp,css,figma,github,mongodb,mysql,postman,py,react,tailwind,vscode,php,bootstrap,vercel,nodejs,photoshop&perline=14" />
-  </a>
-</p>
+\<br clear="both"/>
 
+---
 
+### 🛠️ Languages and Tools
 
-<a href="https://github.com/vibrantfix#gh-dark-mode-only">
-  <img src="https://capsule-render.vercel.app/api?section=footer&type=waving&color=0:243694,50:264778,100:427786" alt="Header" width="100%" align = "left"/>
-  </a>
+#### Frontend Development
 
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)" /> \</p>
 
+#### Backend Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,fastapi,php,java](https://skillicons.dev/icons?i=nodejs,express,python,fastapi,php,java)" /> \</p>
+
+#### Database & Cloud
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,vercel](https://skillicons.dev/icons?i=mysql,mongodb,firebase,supabase,vercel)" /> \</p>
+
+#### Design & Development Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=figma,git,github,vscode,postman,photoshop](https://skillicons.dev/icons?i=figma,git,github,vscode,postman,photoshop)" /> \</p>
+
+---
+
+### 🚀 Featured Projects
+
+- **RentGuard** – AI-powered personalized rental property recommendation and scam risk detection system.
+- **Roy Brothers** – AI-assisted interactive 3D gem exploration and jewelry purchasing platform.
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=thisari-hettiarachchi&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=thisari-hettiarachchi\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=thisari-hettiarachchi&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=thisari-hettiarachchi\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=thisari-hettiarachchi&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=thisari-hettiarachchi\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+---
+
+### 🤝 Connect With Me
+
+\<p align="center">   \<a href="mailto\:msthisari\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" alt="Gmail" />   \</a>   \<a href="[https://www.linkedin.com/in/thisarihettiarachchi-40a431228/](https://www.linkedin.com/in/thisarihettiarachchi-40a431228/)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/thisari-hettiarachchi](https://github.com/thisari-hettiarachchi)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" alt="GitHub" />   \</a>   \<a href="[https://www.behance.net/thisarihettiar](https://www.behance.net/thisarihettiar)">     \<img src="[https://skillicons.dev/icons?i=behance](https://skillicons.dev/icons?i=behance)" alt="Behance" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; 💜 \<i>Learning, Building, and Growing Every Day.\</i>
+\</p>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000f3f,50:4b41e1,100:427786&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:000f3f,50:4b41e1,100:427786\&height=120\&section=footer)" width="100%" />
