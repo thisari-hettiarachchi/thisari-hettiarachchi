@@ -21,11 +21,7 @@ I enjoy combining technical development with creative thinking to build intuitiv
 
 - 🎓 Final-Year Software Engineering Undergraduate – CINEC Campus
 - 💼 Full-Stack Developer at WestField Campus
-- 🧑‍💻 Former Full-Stack Developer Intern at WestField Campus
 - 🎨 Passionate about UI/UX Design and modern web interfaces
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🔍 Exploring recommendation systems, predictive models, and intelligent applications
-- 🌐 Interested in Cloud Computing, DevOps, Cybersecurity, and System Design
 - 📱 Exploring Mobile Application Development
 - 🧊 Interested in 3D technologies and interactive digital experiences
 - 📚 Continuously learning and improving my software engineering skills
