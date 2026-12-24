@@ -1,14 +1,17 @@
-<h1 align="center">Hi 👋, I'm Thisari Hettiarachchi</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4F6C,50:12708F,100:2EB2D3&height=180&&descSize=18&descAlignY=56&animation=fadeIn" width="100%" >
 
-<h3 align="center">Building Digital Experiences Through Code, Creativity & Innovation 🚀</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Thisari%20Hettiarachchi&fontSize=44&fontColor=2EB2D3&fontAlignY=38&desc=Building%20Digital%20Experiences%20Through%20Code%2C%20Creativity%20%26amp%3B%20Innovation%20%F0%9F%9A%80&descSize=18&descAlignY=76&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Thisari%20Hettiarachchi&fontSize=44&fontColor=12708F&fontAlignY=38&desc=Building%20Digital%20Experiences%20Through%20Code%2C%20Creativity%20%26amp%3B%20Innovation%20%F0%9F%9A%80&descSize=18&descAlignY=76&animation=fadeIn" width="100%" alt="Hi, I'm Thisari Hettiarachchi. Building Digital Experiences Through Code, Creativity &amp; Innovation" />
+</picture>
 
 <p align="center">
-  <a href="https://thisari-hettiarachchi.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-thisari--hettiarachchi.vercel.app-2EB2D3?style=for-the-badge&labelColor=030712" alt="Portfolio: thisari-hettiarachchi.vercel.app" /></a>
+  <a href="https://thisari-hettiarachchi.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-thisari--hettiarachchi.vercel.app-12708F?style=for-the-badge&labelColor=030712" alt="Portfolio: thisari-hettiarachchi.vercel.app" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dthisari-hettiarachchi&query=%28%2F%2F*%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&color=2EB2D3&labelColor=030712&logo=github&logoColor=2EB2D3" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/thisari-hettiarachchi?label=Followers&style=for-the-badge&color=2EB2D3&labelColor=030712&logo=github&logoColor=2EB2D3" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dthisari-hettiarachchi&query=%28%2F%2F*%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&color=12708F&labelColor=030712&logo=github&logoColor=white" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/thisari-hettiarachchi?label=Followers&style=for-the-badge&color=12708F&labelColor=030712&logo=github&logoColor=white" alt="GitHub Followers" />
 </p>
 
 ---
