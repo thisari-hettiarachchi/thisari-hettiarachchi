@@ -3,8 +3,12 @@
 <h3 align="center">Building Digital Experiences Through Code, Creativity & Innovation 🚀</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=thisari-hettiarachchi&label=Profile%20Views&color=4b41e1&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/thisari-hettiarachchi?label=Followers&style=flat&color=4b41e1" alt="GitHub Followers" />
+  <a href="https://thisari-hettiarachchi.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-thisari--hettiarachchi.vercel.app-2EB2D3?style=for-the-badge&labelColor=030712" alt="Portfolio: thisari-hettiarachchi.vercel.app" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dthisari-hettiarachchi&query=%28%2F%2F*%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D&label=Profile%20Views&style=for-the-badge&color=2EB2D3&labelColor=030712&logo=github&logoColor=2EB2D3" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/thisari-hettiarachchi?label=Followers&style=for-the-badge&color=2EB2D3&labelColor=030712&logo=github&logoColor=2EB2D3" alt="GitHub Followers" />
 </p>
 
 ---
@@ -85,41 +89,32 @@ I enjoy combining technical development with creative thinking to build intuitiv
 
 ## 📊 GitHub Statistics
 
+
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thisari-hettiarachchi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=thisari-hettiarachchi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thisari-hettiarachchi&show_icons=true&hide_border=true&border_radius=14&bg_color=030712&title_color=2EB2D3&icon_color=43FFAF&text_color=CBD5E1&ring_color=2EB2D3" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thisari-hettiarachchi&layout=compact&hide_border=true&border_radius=14&bg_color=030712&title_color=2EB2D3&text_color=CBD5E1" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thisari-hettiarachchi&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=thisari-hettiarachchi&hide_border=true&border_radius=14&background=030712&ring=2EB2D3&fire=43FFAF&currStreakNum=F8FAFC&currStreakLabel=2EB2D3&sideNums=F8FAFC&sideLabels=CBD5E1&dates=9CA3AF&stroke=1E293B" alt="GitHub contribution streak" />
 </p>
 
 ---
 
 ## 🤝 Let's Connect!
 
-I'm always interested in connecting with developers, designers, researchers, and technology enthusiasts.
+<p align="center">I'm always interested in connecting with developers, designers, researchers, and technology enthusiasts.</p>
 
 <p align="center">
-  <a href="mailto:msthisari@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
-  </a>
+  <a href="mailto:msthisari@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/thisarihettiarachchi-40a431228/">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/thisarihettiarachchi-40a431228/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/thisari-hettiarachchi">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-  <a href="https://www.figma.com/@thettiarachchi">
-    <img src="https://skillicons.dev/icons?i=figma" alt="Figma" />
-  </a>
+  <a href="https://github.com/thisari-hettiarachchi"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  &nbsp;
+  <a href="https://www.figma.com/@thettiarachchi"><img src="https://skillicons.dev/icons?i=figma" alt="Figma" /></a>
 </p>
 
-<p align="center">
-  🌐 <b>Portfolio:</b> <a href="https://thisari-hettiarachchi.vercel.app/">thisari-hettiarachchi.vercel.app</a>
-</p>
 
 ---
 
@@ -129,4 +124,4 @@ I'm always interested in connecting with developers, designers, researchers, and
   <i>Turning ideas into digital experiences, one line of code at a time.</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000f3f,50:4b41e1,100:427786&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B4F6C,50:12708F,100:2EB2D3&height=120&section=footer" width="100%" alt="" />
