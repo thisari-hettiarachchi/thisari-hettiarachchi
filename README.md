@@ -111,7 +111,7 @@ I enjoy combining technical development with creative thinking to build intuitiv
 <p align="center">
   <a href="mailto:msthisari@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/thisarihettiarachchi-40a431228/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/thisari-hettiarachchi-40a431228"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
   <a href="https://github.com/thisari-hettiarachchi"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
   &nbsp;
